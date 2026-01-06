@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "editablegolemspawns",
+  "version": "1.1",
+  "name": "Editable Golem Spawns",
+  "description": "Adds a way to change the villager golem spawning cooldown",
+  "authors": [
+    "smokez4"
+  ],
+  "contributors": [],
+  "contact": {
+    "homepage": "",
+    "sources": "",
+    "issues": ""
+  },
+  "license": "MIT",
+  "icon": "assets/editablegolemspawns/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "smokez4.EditableGolemSpawns"
+    ],
+    "modmenu": [
+      "smokez4.ModMenuImpl"
+    ]
+  },
+    "mixins": [
+      "editablegolemspawns.mixins.json"
+    ],
+
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "*",
+    "cloth-config2": "*"
+  }
+}
